@@ -17,7 +17,7 @@ Docs map — read per the ritual, don't skip it:
 
 Layout: <code dirs, one line>.
 
-## How this team works
+## How this team works ({{OWNER}}, {{DATE}})
 
 This section wins over any older step in this repo's docs, skills or prompts.
 The flow keeps agents moving: plans need no sign-off, every PR is reviewed by

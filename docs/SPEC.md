@@ -29,7 +29,7 @@ questions. Cite the source next to each fact.>
 
 ## Success criteria by sprint
 
-See TRACKER.md — every sprint ends with a live demo {{OWNER}} can run.
+See TRACKER.md — every sprint ends with one demo {{OWNER}} runs.
 
 ## Non-goals (this project)
 
