@@ -54,6 +54,19 @@ an independent QC agent, and a QC PASS merges it.
 8. **Quiet by default.** Write to {{OWNER}} only when they must act or decide,
    at a milestone, or to give a result they asked for. No acknowledgments and
    no progress relays.
+9. **One feature table is the tracker for major updates.** The lead writes a
+   short brief as a table: each major feature and its definition of done.
+   {{OWNER}} reviews and approves it. From then on that doc is the tracker for
+   all major updates as features ship: sessions keep each row's status current
+   (active, waiting, complete), tell {{OWNER}} about the other rows when one is
+   checked off, and link the doc in every big update to them. Technical specs
+   for a feature (what is needed and expected) live outside that tracker: the
+   lead reaches out to {{OWNER}} to discuss them. These two contacts (approving
+   the table, and the technical spec details of a feature) are in addition to
+   item 6's list; item 5 still covers every other gap, and TRACKER work does
+   not wait for the table's approval (item 7). `docs/TRACKER.md` stays the
+   sprint ladder sessions work from.
+   Feature table: <link, once {{OWNER}} has approved it>.
 
 ## Engineering values (apply to every bite)
 

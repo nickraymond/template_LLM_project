@@ -35,7 +35,8 @@ docs/PROMPTS.md                owner's kickoff prompts (verbatim, fill <N>/<slug
    sprint ladder. DESIGN.md / DEV_LOG.md start near-empty — agents fill them.
 4. Add project code dirs; update the layout lines in CLAUDE.md and TRACKER.md.
 5. Fill every `<...>` slot: CLAUDE.md "How this team works" 6 (the project's
-   own asks) and value 7 (runtime constraints); TRACKER rule 8 (hard rules);
+   own asks), 9 (the feature table's link, once approved) and value 7 (runtime
+   constraints); TRACKER rule 8 (hard rules);
    the test command and runtime check in `.claude/agents/qc.md`. Its
    `model: fable` line picks the QC model: change it if you want another.
 6. First session: paste the "New sprint" prompt from docs/PROMPTS.md.
@@ -64,5 +65,7 @@ docs/PROMPTS.md                owner's kickoff prompts (verbatim, fill <N>/<slug
   short list in CLAUDE.md, questions batched with a recommendation
 - Feature branch for ALL new work (`sprint/<n>-<slug>`); never commit to main
 - Every sprint ends with one demo OWNER runs
+- One feature table (major features, definition of done), approved by OWNER,
+  tracks major updates; feature tech specs are discussed with OWNER outside it
 - DEV_LOG entry every session; DESIGN updated on any decision
 - Facts carry sources; unknowns get flagged, not guessed
