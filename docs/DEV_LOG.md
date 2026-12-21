@@ -22,4 +22,4 @@ what broke, what's next.*
 **Branch:** n/a
 **Done:** docs created from agent-process-template; SPEC and sprint ladder filled.
 **Broke/surprised us:** nothing yet.
-**Next:** S0, plan nibble — {{OWNER}} gate.
+**Next:** S0, first bite: plan at the top of its draft PR, then QC.

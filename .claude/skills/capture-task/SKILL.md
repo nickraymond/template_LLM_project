@@ -14,7 +14,7 @@ OWNER: **{{OWNER}}**. New work goes through the tracker — never straight into 
 2. **Size it:**
    - Fits in one ~300 LoC bite → single TODO checkbox.
    - Bigger → break into bites; if it has its own demo, propose it as a new
-     sprint (OWNER approves sprint additions).
+     sprint (a Lead call, logged in DESIGN; OWNER is told in the next demo note).
    - Not this project's scope (see SPEC.md §Non-goals) → Icebox with one line
      of context.
 3. **Place it:**
@@ -22,7 +22,7 @@ OWNER: **{{OWNER}}**. New work goes through the tracker — never straight into 
    - Belongs later → the sprint whose goal it serves.
    - Someday/maybe → Icebox.
 4. **State it well:** every TODO is verifiable ("X prints Y", "demo Z passes"),
-   not vague ("improve X"). If it changes requirements, update SPEC.md too and
-   tell OWNER.
+   not vague ("improve X"). If it changes requirements, ask OWNER before
+   SPEC.md changes.
 5. **Mid-bite discipline:** capturing a task does NOT mean doing it now. Finish
    the current bite; new work waits its turn unless OWNER re-prioritizes.

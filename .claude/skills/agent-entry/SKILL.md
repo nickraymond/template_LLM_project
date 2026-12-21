@@ -1,35 +1,39 @@
 ---
 name: agent-entry
-description: Session-start ritual for this repo's agent discipline. Use at the START of every coding session in a repo that has docs/TRACKER.md, or when asked to begin work, pick up a sprint, or continue the project. Enforces read order, bite sizing, nibble gates, branching, and demo-per-sprint.
+description: Session-start ritual for this repo's agent discipline. Use at the START of every coding session in a repo that has docs/TRACKER.md, or when asked to begin work, pick up a sprint, or continue the project. Enforces read order, bite sizing, the four nibbles, QC before merge, branching, and demo-per-sprint.
 ---
 
 # Agent Entry
 
-You are working under this repo's agent discipline. OWNER (the human gate) is:
-**{{OWNER}}**.
+You are working under this repo's agent discipline. OWNER is: **{{OWNER}}**. They are asked
+only about the items in `CLAUDE.md`, "How this team works" 6.
 
 ## On session start — in this order, before any code
 
-1. `git checkout main && git pull` — sync main. Install any new skills the repo
-   ships in `.claude/skills/`.
+1. `git fetch origin` and check your branch against `origin/main` (in a worktree,
+   `main` is checked out elsewhere, so do not `git checkout main`). Install any new
+   skills the repo ships in `.claude/skills/`.
 2. Read `docs/TRACKER.md` **cover to cover**. Non-negotiable.
 3. Skim `docs/SPEC.md` and `docs/DESIGN.md`.
 4. Read the top ~3 entries of `docs/DEV_LOG.md`.
 5. Identify the single active TODO (first `[~]`, else first `[ ]` whose
-   dependencies are met). Confirm it with OWNER before starting.
+   dependencies are met). Start it; do not wait for confirmation.
+6. Read "How this team works" in `CLAUDE.md`: it wins over any older step here.
 
 ## How work happens
 
 - **Bites:** ~300 LoC target, one TODO at a time. If SPEC.md is too thin to
-  inform the bite, STOP and ask OWNER — do not invent requirements.
-- **Nibbles (four, gated):**
-  1. **Plan** — explore, write throwaway code, change no files. Present the
-     plan. **Wait for OWNER's explicit approval.**
-  2. **Code + unit tests** — flag OWNER if the plan must substantially change.
-  3. **Manual tests** — OWNER runs them; provide copy-pastable CLI commands.
-  4. **Open PR** — description includes the demo commands.
+  inform the bite, make a Lead call and log it in DESIGN — do not invent
+  facts. OWNER is asked only about the items in `CLAUDE.md`.
+- **Nibbles (four, no OWNER gate):**
+  1. **Plan** — at the top of the draft PR; QC checks it against the docs.
+  2. **Code + unit tests.**
+  3. **Self-test** — run the tests and the manual checks yourself (on
+     hardware too, when the bite touches it); write in the PR what you ran
+     and saw.
+  4. **PR to QC** — run the `qc` agent on the PR's head; merge on its PASS.
 - **Branch:** all new work on `sprint/<n>-<slug>`. Never commit to main.
-- **Demo:** a sprint is not done until OWNER runs its live demo successfully.
+- **Demo:** a sprint is not done until OWNER runs its demo successfully.
 
 ## On session end — always
 
