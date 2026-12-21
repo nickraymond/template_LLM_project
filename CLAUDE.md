@@ -4,7 +4,8 @@
 
 This repo runs on the agent discipline in **docs/TRACKER.md**. Before any other
 work: run **/agent-entry** (or follow the Rules for Agents at the top of
-docs/TRACKER.md). Owner and approval gate: **{{OWNER}}**.
+docs/TRACKER.md). Owner: **{{OWNER}}** (what they are asked about: "How this
+team works" 6).
 
 Docs map — read per the ritual, don't skip it:
 
@@ -15,6 +16,44 @@ Docs map — read per the ritual, don't skip it:
 - `docs/PROMPTS.md` — {{OWNER}}'s kickoff prompts
 
 Layout: <code dirs, one line>.
+
+## How this team works ({{OWNER}}, {{DATE}})
+
+This section wins over any older step in this repo's docs, skills or prompts.
+The flow keeps agents moving: plans need no sign-off, every PR is reviewed by
+an independent QC agent, and a QC PASS merges it.
+
+1. **Plans need no approval from {{OWNER}}.** The builder writes the bite's plan
+   at the top of its draft PR; QC checks it against SPEC, TRACKER and DESIGN;
+   the builder carries on.
+2. **Every PR is reviewed by QC before it merges.** QC is a fresh session or
+   agent that did not write the code (`.claude/agents/qc.md`). It gives PASS
+   or FAIL on the PR's exact head commit. The builder decides nothing about
+   its own review: every FAIL finding is fixed or answered in the PR.
+3. **A PR merges once QC passes it.** On a PASS for the exact head, the session
+   that opened the PR merges it (squash) and checks `main` afterwards. A new
+   commit after the PASS needs a new PASS. {{OWNER}} does not need to read or
+   merge PRs. Exception: a PR that changes `CLAUDE.md`, TRACKER's Rules for
+   Agents, anything under `.claude/`, `docs/PROMPTS.md`, SPEC's hard
+   constraints, or the goal or scope also needs {{OWNER}}'s own words asking
+   for the change, quoted in the PR.
+4. **{{OWNER}} tests once per sprint.** Each sprint ends with one demo they can
+   run (TRACKER), handed over with the exact steps. Builders test each bite
+   themselves and say in the PR what they ran and saw. {{OWNER}}'s feedback
+   becomes TRACKER items.
+5. **Gaps in the spec are Lead calls.** The session leading the work decides
+   within the spec's intent, logs the call in DESIGN's decision log as "Lead
+   call", and lists it in the next demo note. {{OWNER}} can reverse any of them.
+6. **{{OWNER}} is asked only about:** a change to or contradiction of the spec
+   or a hard constraint; anything that could damage hardware or data;
+   money; <project-specific asks, e.g. sends to outside services, flashes,
+   contract changes>. Questions are saved up and sent together, each with a
+   recommendation.
+7. **No "confirm" or "wait for my go" steps** outside item 6. Sessions take the
+   next open TRACKER item.
+8. **Quiet by default.** Write to {{OWNER}} only when they must act or decide,
+   at a milestone, or to give a result they asked for. No acknowledgments and
+   no progress relays.
 
 ## Engineering values (apply to every bite)
 
